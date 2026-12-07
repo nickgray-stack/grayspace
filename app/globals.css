@@ -366,6 +366,15 @@ html.js .r.in{opacity:1; transform:none;}
 .contact .field input,.contact .field textarea{font:inherit; font-size:1.05rem; color:var(--fg); background:transparent; border:0; border-bottom:1px solid var(--border); padding:8px 0; border-radius:0; resize:vertical; transition:border-color .2s;}
 .contact .field input:focus,.contact .field textarea:focus{outline:none; border-color:var(--fg);}
 .contact .cbtn.submit{align-self:flex-start; margin-top:6px;}
+.contact .cbtn.submit:disabled{opacity:.6; cursor:default;}
+.contact .field.bad input,.contact .field.bad textarea{border-color:var(--fg);}
+.contact .ferr{font-size:.9rem; color:var(--fg);}
+.contact .cerr{margin:0; font-size:.95rem; color:var(--fg);}
+.contact .cerr a{color:inherit;}
+.contact .hp{position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;}
+.contact .csent{gap:8px;}
+.contact .csent-h{margin:0; font-size:clamp(1.3rem,2.2vw,1.7rem); font-weight:600; letter-spacing:-.01em;}
+.contact .csent-p{margin:0; font-size:1.05rem; color:var(--muted);}
 .contact .cnote{margin-top:clamp(30px,5vw,54px); font-size:.9rem; color:var(--muted);}
 
 /* ---- Asset slots (media still to be made) — see GapBox in CaseStudyBody ---- */
